@@ -12,6 +12,8 @@ $ /Applications/Karabiner.app/Contents/Library/bin/karabiner export > dir/filena
 $ /Applications/Karabiner.app/Contents/Library/bin/karabiner export > ~/Desktop/karabiner-import.sh
 ```
 
+*このリポジトリでは[こちら](https://github.com/seak0503/macOSX10Tools/blob/master/Karabiner/karabiner-import.sh)に生成したスクリプトを置いています*
+
 **Karabinerをインストールした直後のPCで設定用スクリプトを実行して、設定をインポート**
 
 構文:
